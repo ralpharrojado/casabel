@@ -1,10 +1,10 @@
 import { getSupabase } from '@/lib/supabase';
-import Nav from '@/components/Nav';
-import Hero from '@/components/Hero';
-import Rooms from '@/components/Rooms';
-import Amenities from '@/components/Amenities';
-import Gallery from '@/components/Gallery';
-import Booking from '@/components/Booking';
+import Nav from '@/components/nav';
+import Hero from '@/components/hero';
+import Rooms from '@/components/rooms';
+import Amenities from '@/components/amenities';
+import Gallery from '@/components/gallery';
+import Booking from '@/components/booking';
 import ClientEffects from '@/components/ClientEffects';
 
 export default async function Page() {
